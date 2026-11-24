@@ -1,0 +1,49 @@
+name: Docs issue
+description: Report a mistake, gap or unclear section in the AICredits documentation.
+title: "[Docs]: "
+labels: ["documentation", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping us improve the docs at <https://aicredits.in/docs>.
+
+        The docs source is not in this repository, so we apply the changes for you. **This issue is public**, so please do not include API keys or private data.
+  - type: input
+    id: url
+    attributes:
+      label: Page URL
+      placeholder: https://aicredits.in/docs/...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - Incorrect or outdated information
+        - Missing information
+        - Unclear or confusing
+        - Broken link or code sample
+        - Typo or formatting
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested fix
+      description: The wording or code you would like to see. Optional, but it speeds things up.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true

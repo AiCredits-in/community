@@ -1,0 +1,86 @@
+name: Bug report
+description: Something in the AICredits API, dashboard or docs does not work as expected.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+
+        **This issue is public.** Do not paste API keys, payment IDs, account emails, or private prompts and responses. Redact them first.
+        For wallet, payment or account problems, email [support@aicredits.in](mailto:support@aicredits.in) instead.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A short, clear description of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - API (chat completions)
+        - API (other endpoint)
+        - Streaming
+        - Tool calling / function calling
+        - Images, audio or other non-text models
+        - MCP
+        - Dashboard
+        - Docs site
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model ID
+      description: The exact model string you sent, for example `provider/model-name`.
+      placeholder: provider/model-name
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The smallest request that reproduces the problem. Replace your key with `YOUR_API_KEY`.
+      render: shell
+      placeholder: |
+        curl https://api.aicredits.in/v1/chat/completions \
+          -H "Authorization: Bearer YOUR_API_KEY" \
+          -H "Content-Type: application/json" \
+          -d '{"model": "provider/model-name", "messages": [{"role": "user", "content": "Hello"}]}'
+    validations:
+      required: true
+  - type: textarea
+    id: response
+    attributes:
+      label: Response or error message
+      description: The full error body and HTTP status code. Remove anything private.
+      render: json
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen?
+      description: Date, time and time zone. This helps us find it in our logs.
+      placeholder: 2026-11-24 14:30 IST
+  - type: input
+    id: client
+    attributes:
+      label: Client or SDK
+      description: SDK or tool and its version, for example `openai-python 1.50`, `curl`, `Cursor`.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: I removed all API keys, payment details and private data from this report.
+          required: true

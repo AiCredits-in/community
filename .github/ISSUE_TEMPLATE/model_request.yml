@@ -1,0 +1,70 @@
+name: Model or provider request
+description: Ask for a model or provider to be added to AICredits.
+title: "[Model]: "
+labels: ["model-request", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us which model you need. **This issue is public**, so please do not include API keys or private data.
+
+        Check the [docs](https://aicredits.in/docs) first, since the model may already be available.
+  - type: input
+    id: model
+    attributes:
+      label: Model name
+      description: The model as the provider names it.
+      placeholder: Example Model 2 Pro
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider
+      description: The company or platform that serves the model.
+      placeholder: Example Labs
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Link to the provider's official model page or docs
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Model type
+      options:
+        - Text or chat
+        - Reasoning
+        - Image generation
+        - Audio (speech to text or text to speech)
+        - Video
+        - Embeddings
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: What will you use it for?
+      description: Your use case helps us decide what to prioritise.
+    validations:
+      required: true
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: How soon do you need it?
+      options:
+        - No rush
+        - Within a month
+        - As soon as possible
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for this model.
+          required: true

@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or share an idea
+    url: https://github.com/AiCredits-in/community/discussions
+    about: Questions, ideas and show-and-tell belong in Discussions, not Issues.
+  - name: Account, wallet or payment help
+    url: mailto:support@aicredits.in
+    about: Email us privately. Do not post payment IDs, account emails or API keys in a public issue.
+  - name: Report a security vulnerability
+    url: https://github.com/AiCredits-in/community/security/advisories/new
+    about: Report security problems privately. Never open a public issue for them.
+  - name: Documentation
+    url: https://aicredits.in/docs
+    about: Guides and API reference.
+  - name: Join the community on Discord
+    url: https://discord.gg/gbxArYvqb7
+    about: Chat with other developers using AICredits.

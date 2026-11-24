@@ -1,0 +1,19 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets: never commit these to a public repo
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Local scratch
+tmp/
+*.log
+node_modules/
+__pycache__/
+.venv/

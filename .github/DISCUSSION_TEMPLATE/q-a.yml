@@ -1,0 +1,26 @@
+title: "[Question]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask your question here. This is a public space, so **do not include API keys, payment IDs or private data**.
+        For wallet, payment or account help, email [support@aicredits.in](mailto:support@aicredits.in).
+        Please check the [docs](https://aicredits.in/docs) first.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Include the endpoint, model, SDK and the exact error. Redact anything private.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting
+      options:
+        - label: I removed all keys and private data from this post.
+          required: true

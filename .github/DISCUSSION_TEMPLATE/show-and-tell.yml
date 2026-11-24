@@ -1,0 +1,23 @@
+title: "[Show and tell]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Show us what you built with AICredits. This is a public space, so please do not include API keys or private data.
+  - type: textarea
+    id: project
+    attributes:
+      label: What did you build?
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Repo, demo or write-up. Optional.
+      placeholder: https://
+  - type: textarea
+    id: models
+    attributes:
+      label: Models and setup
+      description: Which models and SDKs did you use, and what did you learn? Optional.

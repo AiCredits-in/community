@@ -1,0 +1,20 @@
+title: "[Idea]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an early idea or open question. This is a public space, so please do not include API keys or private data.
+        For a concrete, actionable request, use the Feature request form under Issues.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: Tell us about the problem it solves for you.
+    validations:
+      required: true
