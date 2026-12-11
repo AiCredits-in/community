@@ -8,6 +8,8 @@ The public place to talk to the AICredits team and to other developers building 
 https://api.aicredits.in/v1
 ```
 
+It speaks the OpenAI Chat Completions and OpenAI Responses APIs, the Anthropic Messages API (for Claude Code) and the Gemini-native API, all with the same key.
+
 > This repository does **not** contain the AICredits platform source code. It is where feedback, requests and community contributions live.
 
 ## What you can do here
@@ -20,7 +22,9 @@ https://api.aicredits.in/v1
 | Report a docs mistake or gap | [Open a docs issue](../../issues/new?template=docs_issue.yml) |
 | Ask a question or share an idea | [Start a discussion](../../discussions) |
 | Show what you built | [Show and tell](../../discussions/categories/show-and-tell) |
-| Find runnable examples | [AICredits Cookbook](https://github.com/chetanrakheja/aicredits-cookbook) |
+| Set up Claude Code, Codex CLI or OpenCode | [AICredits CLI](https://github.com/AiCredits-in/cli): `npx aicredits init` |
+| Use AICredits in n8n | [n8n-nodes-aicredits](https://github.com/AiCredits-in/n8n-nodes-aicredits) |
+| Find runnable examples | [AICredits Cookbook](https://github.com/AiCredits-in/cookbook) |
 | Report a security problem | [Read SECURITY.md](SECURITY.md). Do not open a public issue. |
 | Get help with your account, wallet or a payment | Email [support@aicredits.in](mailto:support@aicredits.in) |
 
@@ -30,6 +34,10 @@ Please search existing issues and discussions first. Adding a 👍 to an existin
 
 - Website: <https://aicredits.in>
 - Docs: <https://aicredits.in/docs>
+- Models and prices: <https://aicredits.in/models>
+- Service status: <https://aicredits.in/status>
+- CLI: [AiCredits-in/cli](https://github.com/AiCredits-in/cli) (`npx aicredits init`)
+- n8n node: [AiCredits-in/n8n-nodes-aicredits](https://github.com/AiCredits-in/n8n-nodes-aicredits)
 - Discord: <https://discord.gg/gbxArYvqb7>
 - Support: [support@aicredits.in](mailto:support@aicredits.in)
 

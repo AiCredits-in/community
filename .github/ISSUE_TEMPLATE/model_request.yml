@@ -8,7 +8,7 @@ body:
       value: |
         Tell us which model you need. **This issue is public**, so please do not include API keys or private data.
 
-        Check the [docs](https://aicredits.in/docs) first, since the model may already be available.
+        Check the [models page](https://aicredits.in/models) first, since the model may already be available.
   - type: input
     id: model
     attributes:
