@@ -14,4 +14,4 @@
 - [ ] This pull request is focused on one change.
 - [ ] I did not include API keys, tokens, payment details or private data.
 - [ ] I did not paste content I do not have the right to share under the MIT License.
-- [ ] I read [CONTRIBUTING.md](../CONTRIBUTING.md).
+- [ ] I read [CONTRIBUTING.md](https://github.com/AiCredits-in/community/blob/main/CONTRIBUTING.md).

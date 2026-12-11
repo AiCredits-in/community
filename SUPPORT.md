@@ -5,7 +5,10 @@ Pick the channel that fits your question.
 | Need | Where |
 |---|---|
 | How do I use the API, a model or an SDK? | [Docs](https://aicredits.in/docs), then [Discussions](../../discussions) |
-| Runnable examples | [AICredits Cookbook](https://github.com/chetanrakheja/aicredits-cookbook) |
+| Set up Claude Code, Codex CLI or OpenCode | [AICredits CLI](https://github.com/AiCredits-in/cli): `npx aicredits init` |
+| Use AICredits in n8n | [n8n-nodes-aicredits](https://github.com/AiCredits-in/n8n-nodes-aicredits) |
+| Is a model available, or is the service down? | [Models](https://aicredits.in/models) and [Status](https://aicredits.in/status) |
+| Runnable examples | [AICredits Cookbook](https://github.com/AiCredits-in/cookbook) |
 | Something is broken for everyone, or looks like a bug | [Bug report](../../issues/new?template=bug_report.yml) |
 | I want a new feature | [Feature request](../../issues/new?template=feature_request.yml) |
 | I want a new model or provider | [Model request](../../issues/new?template=model_request.yml) |

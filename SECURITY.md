@@ -26,7 +26,7 @@ Please do **not** include real customer data or live API keys that are not yours
 
 ## Scope
 
-In scope: `aicredits.in`, `api.aicredits.in`, the AICredits dashboard and its admin surfaces.
+In scope: `aicredits.in`, `api.aicredits.in`, `admin.aicredits.in`, the AICredits dashboard and its admin surfaces, the [`aicredits` CLI](https://github.com/AiCredits-in/cli) and the AICredits MCP server.
 
 Out of scope:
 

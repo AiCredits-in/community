@@ -30,6 +30,11 @@ body:
       options:
         - API (chat completions)
         - API (other endpoint)
+        - Responses API
+        - Anthropic Messages / Claude Code
+        - Gemini API (native)
+        - Management API
+        - CLI (npx aicredits)
         - Streaming
         - Tool calling / function calling
         - Images, audio or other non-text models
